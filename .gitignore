@@ -1,0 +1,11 @@
+# Игнорировать все node_modules везде
+**/node_modules/
+
+# Кэш питона
+**/__pycache__/
+*.pyc
+
+**/default.json
+
+# Логи
+*.log
